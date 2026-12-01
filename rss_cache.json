@@ -3,6 +3,13 @@
     "rss": "https://anchor.fm/s/edbe9770/podcast/rss",
     "episodes": [
       {
+        "date": "2026-11-30T00:43:16+09:00",
+        "title": "#2-31 「沈んだバネの分」ゲストわたあめ職人ごうさん",
+        "link": "https://podcasters.spotify.com/pod/show/a7lsk4gucf/episodes/2-31-e3t7dvn",
+        "guid": "719fc0fa-c061-4941-9e31-c94c03b6772a",
+        "show": "おかわりラジオ🍚"
+      },
+      {
         "date": "2026-11-17T22:00:00+09:00",
         "title": "#2-30 「なんでもない話をしに」ゲスト 細谷 柊太 さん",
         "link": "https://podcasters.spotify.com/pod/show/a7lsk4gucf/episodes/2-30-e3ruge4",
@@ -1088,6 +1095,13 @@
   "1": {
     "rss": "https://anchor.fm/s/1082bfa80/podcast/rss",
     "episodes": [
+      {
+        "date": "2026-12-01T11:05:14+09:00",
+        "title": "#119 30年ぶりに会う同窓生たち",
+        "link": "https://podcasters.spotify.com/pod/show/nami090/episodes/119-30-e3takub",
+        "guid": "8f08c644-bf76-4849-b5d0-abc55b957755",
+        "show": "なみさんの焚べるラジオ"
+      },
       {
         "date": "2026-11-18T10:55:21+09:00",
         "title": "#118 一生続くであろうどぎつい仲間たち",
