@@ -3,6 +3,13 @@
     "rss": "https://anchor.fm/s/edbe9770/podcast/rss",
     "episodes": [
       {
+        "date": "2026-12-03T00:49:00+09:00",
+        "title": "#2-32 「たくさんまわり道をした先に」ゲスト わたあめ職人ごうちゃん",
+        "link": "https://podcasters.spotify.com/pod/show/a7lsk4gucf/episodes/2-32-e3t7ef3",
+        "guid": "65d997d2-3428-4c12-bf32-483978a7c147",
+        "show": "おかわりラジオ🍚"
+      },
+      {
         "date": "2026-11-30T00:43:16+09:00",
         "title": "#2-31 「沈んだバネの分」ゲストわたあめ職人ごうさん",
         "link": "https://podcasters.spotify.com/pod/show/a7lsk4gucf/episodes/2-31-e3t7dvn",
@@ -700,6 +707,13 @@
   "10": {
     "rss": "https://anchor.fm/s/110de22fc/podcast/rss",
     "episodes": [
+      {
+        "date": "2026-12-03T10:00:00+09:00",
+        "title": "#29 1か月半会わない間に、看板がついていた｜ソルトステーションと本屋の話",
+        "link": "https://podcasters.spotify.com/pod/show/fvpkbq5p1a8/episodes/29-1-e3tdj5o",
+        "guid": "0b30783e-dd97-436b-bb81-004d02105175",
+        "show": "瀬戸内暮らしの大学 校内放送"
+      },
       {
         "date": "2026-11-26T10:00:00+09:00",
         "title": "#28 「辞めたことあるかな」という人の仕事歴｜やめどきの話",

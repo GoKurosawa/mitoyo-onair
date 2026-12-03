@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-02T16:47:42.459378+00:00",
+  "generated_at": "2026-12-03T20:59:32.469128+00:00",
   "programs": [
     {
       "program_id": 13,
@@ -1716,7 +1716,7 @@
       "collector_exit_code": 0,
       "retained_previous": true,
       "observation_mode": "live_browser_with_body_dom",
-      "observation_at": "2026-12-02T16:47:42.573Z"
+      "observation_at": "2026-12-03T20:59:32.672Z"
     }
   ],
   "displayed": 4,
