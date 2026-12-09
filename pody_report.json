@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-08T07:06:00.901469+00:00",
+  "generated_at": "2026-12-09T05:41:12.268220+00:00",
   "programs": [
     {
       "program_id": 13,
@@ -186,7 +186,7 @@
             "scroll_samples": [
               {
                 "round": 0,
-                "count": 20,
+                "count": 40,
                 "unique_count": 20,
                 "height": 3329
               },
@@ -204,6 +204,12 @@
               },
               {
                 "round": 3,
+                "count": 20,
+                "unique_count": 20,
+                "height": 3329
+              },
+              {
+                "round": 4,
                 "count": 20,
                 "unique_count": 20,
                 "height": 3329
@@ -1191,7 +1197,7 @@
                 "round": 0,
                 "count": 7,
                 "unique_count": 27,
-                "height": 2090
+                "height": 3142
               },
               {
                 "round": 1,
@@ -1716,7 +1722,7 @@
       "collector_exit_code": 0,
       "retained_previous": true,
       "observation_mode": "live_browser_with_body_dom",
-      "observation_at": "2026-12-08T07:06:00.962Z"
+      "observation_at": "2026-12-09T05:41:12.848Z"
     }
   ],
   "displayed": 4,
