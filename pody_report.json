@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-11T10:54:29.274641+00:00",
+  "generated_at": "2026-12-12T11:02:00.263254+00:00",
   "programs": [
     {
       "program_id": 13,
@@ -1191,7 +1191,7 @@
                 "round": 0,
                 "count": 7,
                 "unique_count": 27,
-                "height": 900
+                "height": 2022
               },
               {
                 "round": 1,
@@ -1716,7 +1716,7 @@
       "collector_exit_code": 0,
       "retained_previous": true,
       "observation_mode": "live_browser_with_body_dom",
-      "observation_at": "2026-12-11T10:54:29.410Z"
+      "observation_at": "2026-12-12T11:02:00.336Z"
     }
   ],
   "displayed": 4,
