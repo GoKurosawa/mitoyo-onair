@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-14T09:29:40.125090+00:00",
+  "generated_at": "2026-12-15T15:24:39.662005+00:00",
   "programs": [
     {
       "program_id": 13,
@@ -188,7 +188,7 @@
                 "round": 0,
                 "count": 20,
                 "unique_count": 20,
-                "height": 3142
+                "height": 3639
               },
               {
                 "round": 1,
@@ -244,6 +244,15 @@
                 "title": null,
                 "rel": null,
                 "href": "https://pody.jp/login",
+                "disabled": false
+              },
+              {
+                "tag": "A",
+                "text": "わたあめ職人ごう",
+                "label": null,
+                "title": null,
+                "rel": null,
+                "href": "https://pody.jp/search?q=%E3%82%8F%E3%81%9F%E3%81%82%E3%82%81%E8%81%B7%E4%BA%BA%E3%81%94%E3%81%86",
                 "disabled": false
               },
               {
@@ -1191,7 +1200,7 @@
                 "round": 0,
                 "count": 7,
                 "unique_count": 27,
-                "height": 2090
+                "height": 900
               },
               {
                 "round": 1,
@@ -1247,6 +1256,15 @@
                 "title": null,
                 "rel": null,
                 "href": "https://pody.jp/login",
+                "disabled": false
+              },
+              {
+                "tag": "A",
+                "text": "わたあめ職人ごう",
+                "label": null,
+                "title": null,
+                "rel": null,
+                "href": "https://pody.jp/search?q=%E3%82%8F%E3%81%9F%E3%81%82%E3%82%81%E8%81%B7%E4%BA%BA%E3%81%94%E3%81%86",
                 "disabled": false
               },
               {
@@ -1716,7 +1734,7 @@
       "collector_exit_code": 0,
       "retained_previous": true,
       "observation_mode": "live_browser_with_body_dom",
-      "observation_at": "2026-12-14T09:29:40.227Z"
+      "observation_at": "2026-12-15T15:24:39.895Z"
     }
   ],
   "displayed": 4,
