@@ -722,6 +722,13 @@
     "rss": "https://anchor.fm/s/110de22fc/podcast/rss",
     "episodes": [
       {
+        "date": "2026-12-24T10:00:00+09:00",
+        "title": "#32 ローカル外交官って何者ですか｜地域の外交官クラス第3期の話",
+        "link": "https://podcasters.spotify.com/pod/show/fvpkbq5p1a8/episodes/32-3-e3u6umh",
+        "guid": "13c80a92-c23a-4461-be25-857d9f4f028e",
+        "show": "瀬戸内暮らしの大学 校内放送"
+      },
+      {
         "date": "2026-12-17T10:00:00+09:00",
         "title": "#31 私の肩書きは「プロジェクター」｜アマとプロの違いと専門性",
         "link": "https://podcasters.spotify.com/pod/show/fvpkbq5p1a8/episodes/31-e3u6ulf",
@@ -1137,6 +1144,13 @@
   "1": {
     "rss": "https://anchor.fm/s/1082bfa80/podcast/rss",
     "episodes": [
+      {
+        "date": "2026-12-23T11:10:59+09:00",
+        "title": "#122 【変人の団欒】by谷ムー",
+        "link": "https://podcasters.spotify.com/pod/show/nami090/episodes/122-by-e3urrom",
+        "guid": "a469ee3e-c989-46d0-9857-ee8727da1df4",
+        "show": "なみさんの焚べるラジオ"
+      },
       {
         "date": "2026-12-20T12:42:10+09:00",
         "title": "#121 【後編】もっちゃんらしい「人のために」とは",
