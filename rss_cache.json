@@ -1145,6 +1145,13 @@
     "rss": "https://anchor.fm/s/1082bfa80/podcast/rss",
     "episodes": [
       {
+        "date": "2026-12-27T12:01:08+09:00",
+        "title": "#123 【色道の団欒】前編",
+        "link": "https://podcasters.spotify.com/pod/show/nami090/episodes/123-e3v4e4u",
+        "guid": "5decd491-5d9c-41e7-9390-610bf2aea0f7",
+        "show": "なみさんの焚べるラジオ"
+      },
+      {
         "date": "2026-12-23T11:10:59+09:00",
         "title": "#122 【変人の団欒】by谷ムー",
         "link": "https://podcasters.spotify.com/pod/show/nami090/episodes/122-by-e3urrom",
