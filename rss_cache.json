@@ -722,6 +722,13 @@
     "rss": "https://anchor.fm/s/110de22fc/podcast/rss",
     "episodes": [
       {
+        "date": "2026-12-31T10:00:00+09:00",
+        "title": "#33 今年の漢字をAIに聞いてみた｜暮らしの大学の2026年を振り返る",
+        "link": "https://podcasters.spotify.com/pod/show/fvpkbq5p1a8/episodes/33-AI2026-e3ve621",
+        "guid": "71933f6a-3e89-4154-8778-d20bdf76749a",
+        "show": "瀬戸内暮らしの大学 校内放送"
+      },
+      {
         "date": "2026-12-24T10:00:00+09:00",
         "title": "#32 ローカル外交官って何者ですか｜地域の外交官クラス第3期の話",
         "link": "https://podcasters.spotify.com/pod/show/fvpkbq5p1a8/episodes/32-3-e3u6umh",

@@ -1,11 +1,11 @@
 # 公開ポッドキャスト探索
 
-日時: 2026-12-31T10:41:51.222976+09:00
+日時: 2027-01-01T10:53:58.472778+09:00
 
 月次は件数を制限したAppleのみの検索です。地域との関係は未確認。新規番組は自動掲載しません。
 未発見は配信停止・RSS無効を意味しません。候補は運営者が確認してください。
 
-Apple呼出: 10 / 週次対象: 10 / エラー: 0
+Apple呼出: 11 / 週次対象: 0 / エラー: 0
 
 |種別|番組名|公開著者表記|Apple ID|状態|
 |---|---|---|---|---|
@@ -42,29 +42,10 @@ Apple呼出: 10 / 週次対象: 10 / エラー: 0
 |new_program|うんたったラジオ|山本梓、山本ふみこ|1666439319|pending_review|
 |new_program|非常識が新常識に変わる時|山本凌大・安田佳生|1896858528|pending_review|
 |new_program|コーセリラジオ　〜経営者(北欧教育)と音楽家によるここだけの子育てと暮らしの話〜|藤原聡司(経営者/北欧教育) × 山本愛(音楽家)|1889838658|pending_review|
+|new_program|豊中モーニングラジオ|おはよう放送局|6844085581|pending_review|
 
 ## 処理結果
 
-{&quot;program_id&quot;: 3, &quot;status&quot;: &quot;spotify_public_links_only&quot;}  
-{&quot;program_id&quot;: 3, &quot;status&quot;: &quot;unfound_or_review_required&quot;}  
-{&quot;program_id&quot;: 11, &quot;status&quot;: &quot;spotify_public_links_only&quot;}  
-{&quot;program_id&quot;: 11, &quot;status&quot;: &quot;unfound_or_review_required&quot;}  
-{&quot;program_id&quot;: 15, &quot;status&quot;: &quot;spotify_public_links_only&quot;}  
-{&quot;program_id&quot;: 15, &quot;status&quot;: &quot;unfound_or_review_required&quot;}  
-{&quot;program_id&quot;: 14, &quot;status&quot;: &quot;spotify_public_links_only&quot;}  
-{&quot;program_id&quot;: 14, &quot;status&quot;: &quot;unfound_or_review_required&quot;}  
-{&quot;program_id&quot;: 6, &quot;status&quot;: &quot;spotify_public_links_only&quot;}  
-{&quot;program_id&quot;: 6, &quot;status&quot;: &quot;unfound_or_review_required&quot;}  
-{&quot;program_id&quot;: 7, &quot;status&quot;: &quot;spotify_public_links_only&quot;}  
-{&quot;program_id&quot;: 7, &quot;status&quot;: &quot;unfound_or_review_required&quot;}  
-{&quot;program_id&quot;: 16, &quot;status&quot;: &quot;spotify_public_links_only&quot;}  
-{&quot;program_id&quot;: 16, &quot;status&quot;: &quot;unfound_or_review_required&quot;}  
-{&quot;program_id&quot;: 9, &quot;status&quot;: &quot;spotify_public_links_only&quot;}  
-{&quot;program_id&quot;: 9, &quot;status&quot;: &quot;unfound_or_review_required&quot;}  
-{&quot;program_id&quot;: 8, &quot;status&quot;: &quot;spotify_public_links_only&quot;}  
-{&quot;program_id&quot;: 8, &quot;status&quot;: &quot;unfound_or_review_required&quot;}  
-{&quot;program_id&quot;: 5, &quot;status&quot;: &quot;spotify_public_links_only&quot;}  
-{&quot;program_id&quot;: 5, &quot;status&quot;: &quot;unfound_or_review_required&quot;}  
 
 ## エラー（機密情報・本文は記録しません）
 
